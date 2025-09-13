@@ -1,0 +1,17 @@
+﻿@model ToDo.Models.Tasklist
+
+<h1>Implementing Tag Helpers</h1>
+
+<form asp-controller="Home" asp-action="Privacy" method="post">
+    <label asp-for="task"></label>
+    <input asp-for="task" />
+
+    <label asp-for="Description"></label>
+    <input asp-for="Description" />
+
+    <label asp-for="status"></label>
+    <input asp-for="status" />
+    @Html.EditorForModel()
+
+    <button type="submit">Add Task</button>
+</form>
